@@ -1,0 +1,14 @@
+Project Idea: 
+	Predicts a person's likelihood of developing a chronic disease (such as diabetes or heart disease) 
+
+Based on    :
+	their health data and lifestyle (weight, blood pressure, blood sugar, smoking, and physical activity). 
+
+Objective   :
+	 Early detection of at-risk individuals. Develop prevention programs for high-risk individuals. 
+
+Who Benefits:
+	 Ministries of Health 
+	 Insurance companies 	→ identify individuals who need preventive care.
+	 Doctors 		→ can focus on patients most at risk.
+	 The patient themselves → can make early preventive decisions.
